@@ -1,2 +1,3 @@
 thisis my basic Git assignment notes file. 
 this new line was writen inside my cloned repository test.
+This line was added inside the cloned folder.
